@@ -10,7 +10,7 @@ summary: "I’m a sucker for 80s music, and Christmas music from that era does
   captured the feeling of being in the Christmas season. "
 featuredImage: /images/upload/once-upon-a-christmas-album_m-steeves.jpeg
 author: Meaghan Steeves
-draft: true
+draft: false
 ---
 ![](/images/upload/once-upon-a-christmas-album_m-steeves.jpeg)
 
