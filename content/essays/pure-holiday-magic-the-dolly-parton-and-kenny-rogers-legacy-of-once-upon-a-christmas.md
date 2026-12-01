@@ -1,7 +1,7 @@
 ---
 title: "Pure Holiday Magic: The Dolly Parton and Kenny Rogers Legacy of Once
   Upon a Christmas"
-date: 2026-11-30T21:44:00.000-05:00
+date: 2026-12-01T07:10:00.000-05:00
 summary: "I’m a sucker for 80s music, and Christmas music from that era does
   wonders for my dopamine levels. Thus, it was a joy to learn that Dolly
   Parton’s first holiday album, Once Upon a Christmas, came out in 1984 and was
