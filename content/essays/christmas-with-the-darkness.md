@@ -1,6 +1,6 @@
 ---
 title: Christmas With the Darkness
-date: 2026-12-04T02:38:00.000-05:00
+date: 2026-12-04T07:05:00.000-05:00
 summary: After months of this on-and-off sadness, I found myself in a too-warm
   shopping centre leafing through Christmas cards, when I felt a spark of
   recognition. I looked up at the ceiling speakers, squealing opening guitar
@@ -10,7 +10,7 @@ summary: After months of this on-and-off sadness, I found myself in a too-warm
   smile grew across my face. This ridiculous song.
 featuredImage: /images/upload/dark.jpg
 author: Emily Chudy
-draft: true
+draft: false
 ---
 
 
