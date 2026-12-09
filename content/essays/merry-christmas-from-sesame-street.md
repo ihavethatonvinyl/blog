@@ -1,6 +1,6 @@
 ---
 title: Merry Christmas from Sesame Street 
-date: 2026-12-08T19:26:00.000-05:00
+date: 2026-12-09T07:27:00.000-05:00
 summary: 'The record starts with the “Sesame Street Christmas Overture” which
   turns the show’s theme song into a holiday instrumental with Jingle Bells and
   horns from the Sesame Street Festival Orchestra. This is followed by both
@@ -9,7 +9,7 @@ summary: 'The record starts with the “Sesame Street Christmas Overture” whic
   "Deck The Halls.” '
 featuredImage: /images/upload/sesxmas.jpeg
 author: Joe Corey III
-draft: true
+draft: false
 ---
 
 
