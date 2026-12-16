@@ -11,7 +11,7 @@ summary: Late Mornings & Early Afternoons in the Cancer Loft went like this. I�
   Flies Close.”
 featuredImage: /images/upload/elf.webp
 author: Adam Strong
-draft: true
+draft: false
 ---
 
 
@@ -65,7 +65,6 @@ Jay had facial reconstructive surgery on his face after a drunk driver destroyed
 
 ![](/images/upload/ab-.webp)
 
-
 Angel Boy Records put out 7 inch 45 records from my art rock friends Imp, from Greenwood bands called Margo Sells Cargo, later shortened to Margo, Bleedhole, and the Butthole Surfers-obsessed Platypus Pug. One time Jay got a letter from a fan of Margo that lived in Latvia, apparently people couldn’t get enough of Margo there.
 
 “One of my bands is big in Latvia” Jay used to say, with that high pitch kid laugh that always followed fake bragging like that. His bragging was justified, I’ve spotted that Bleedhole / Margo split CD in Leeds, Amsterdam, and Berlin.
@@ -73,8 +72,6 @@ Angel Boy Records put out 7 inch 45 records from my art rock friends Imp, from G
 Jay Carson showed me one can be an artist by organizing other people’s art, putting out their records and going to all of their shows. Some nights I’d go to see a local band and the only folks there were Jay, the band and myself.
 
 Jay and his eternal presence at gigs, leaned up against the back wall of whatever backwater dive bar or hot dog stand. Jay always with a cigarette and a beer leaning against the wall, Jay that smile, and those canines.
-
-
 
 ![](/images/upload/draw.webp)
 
@@ -87,7 +84,6 @@ The term Angel Boy came from a dream Chip had years ago, 1991 when all of the ba
 Chip wrote his dream down the next day, pulled from Chip’s FB account.
 
 Jay wasn’t a typical musician, he figured out a way to integrate found sounds, samples, bits of dialog from old movies, he’d cue them up on stage with headphones on whenever Skankus played live, he’d be there lining up the next quote from Paris Texas. His contribution to Skankus was his contribution to our friend group, he was the glue that brought everyone together, or in our friend group, maybe he was more like nicorette gum.
-
 
 ![](/images/upload/skank.webp)
 
@@ -133,7 +129,6 @@ These three,Andrew and Chip and Jay, when they felt something they did something
 
 How sobriety can be the most wonderful thing. Like a long time single person finding real love, the fact that I could ask Chip questions for this piece, and the stories could come out and he could enjoy telling them, that he told me he had have internalized Jay completely to the point where anything that happens to him I can hear his reaction inside of Chip’s brain.
 
-
 Now as an adult I can ask Andrew from Elf Power about Elf Power songs like when I thought one of the songs awas about Jay it wasn’t but it got us talking about Jay even if only from remote chat windows.
 
 ![](/images/upload/group.webp)
@@ -144,10 +139,7 @@ These three,Andrew and Chip and Jay, when they felt something they did something
 
 How sobriety can be the most wonderful thing. Like a long time single person finding real love, the fact that I could ask Chip questions for this piece, and the stories could come out and he could enjoy telling them, that he told me he had have internalized Jay completely to the point where anything that happens to him I can hear his reaction inside of Chip’s brain.
 
-
 Now as an adult I can ask Andrew from Elf Power about Elf Power songs like when I thought one of the songs was about Jay, it wasn’t, but it got us talking about Jay even if only from remote chat windows.
-
-
 
 Elf Power’s 1996 Record, When the Red King Comes, where ‘Arrow Flies Close’ is from
 
@@ -167,5 +159,8 @@ Those times, the 90s, Neutral Milk Hotel, The Cancer Loft, all of these things h
 
 *And the arrow flies close’*
 
+*Closer all the time.*
 
-*Closer all the time*
+
+
+*Adam Strong is a high school Digital Arts teacher, and the author of the novel Bella Vista, out now from Running Wild Press. He is the founder of the reading series, SongbookPDX, which explores the intersection of story and song. He lives, writes and creates in Portland, OR.*
