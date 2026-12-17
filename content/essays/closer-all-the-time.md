@@ -125,7 +125,7 @@ Our Angel Boy was gone. Jay’s funeral and tribute was the place I most wanted 
 
 ![](/images/upload/fr.webp)
 
-These three,Andrew and Chip and Jay, when they felt something they did something about it .For Jay it was running a record company, for Andrew it was starting a band and turning that band into 30 years and 14 albums worth of material. For Chip it was the courage to turn his life around and quick a thing that almost killed him. If Chip hadn't quit drinking when he did, he would have died in just a few months.’
+These three,Andrew and Chip and Jay, when they felt something they did something about it .For Jay it was running a record company, for Andrew it was starting a band and turning that band into 30 years and 14 albums worth of material. For Chip it was the courage to turn his life around and quit a thing that almost killed him. If Chip hadn't quit drinking when he did, he would have died in just a few months.’
 
 How sobriety can be the most wonderful thing. Like a long time single person finding real love, the fact that I could ask Chip questions for this piece, and the stories could come out and he could enjoy telling them, that he told me he had have internalized Jay completely to the point where anything that happens to him I can hear his reaction inside of Chip’s brain.
 
@@ -135,11 +135,7 @@ Now as an adult I can ask Andrew from Elf Power about Elf Power songs like when 
 
 *From L-R, Andrew Rieger, Chip McKenzie and Van Eliot (Platypus Pug)*
 
-These three,Andrew and Chip and Jay, when they felt something they did something about it .For Jay it was running a record company, for Andrew it was starting a band and turning that band into 30 years and 14 albums worth of material. For Chip it was the courage to turn his life around and quick a thing that almost killed him. If Chip hadn't quit drinking when he did, he would have died in just a few months.’
 
-How sobriety can be the most wonderful thing. Like a long time single person finding real love, the fact that I could ask Chip questions for this piece, and the stories could come out and he could enjoy telling them, that he told me he had have internalized Jay completely to the point where anything that happens to him I can hear his reaction inside of Chip’s brain.
-
-Now as an adult I can ask Andrew from Elf Power about Elf Power songs like when I thought one of the songs was about Jay, it wasn’t, but it got us talking about Jay even if only from remote chat windows.
 
 Elf Power’s 1996 Record, When the Red King Comes, where ‘Arrow Flies Close’ is from
 
@@ -160,7 +156,5 @@ Those times, the 90s, Neutral Milk Hotel, The Cancer Loft, all of these things h
 *And the arrow flies close’*
 
 *Closer all the time.*
-
-
 
 *Adam Strong is a high school Digital Arts teacher, and the author of the novel Bella Vista, out now from Running Wild Press. He is the founder of the reading series, SongbookPDX, which explores the intersection of story and song. He lives, writes and creates in Portland, OR.*
