@@ -1,6 +1,6 @@
 ---
 title: A heavy metal legend, and a small green duck
-date: 2026-12-18T23:21:00.000-05:00
+date: 2026-12-19T08:00:00.000-05:00
 summary: The puppet-forward nature of children’s television in the 80s was
   somewhat universal - it was the days before technology would bring characters
   to life in new fangled ways. However there were certain characters that
@@ -11,7 +11,7 @@ summary: The puppet-forward nature of children’s television in the 80s was
   for a doe-eyed green duck called Orville. 
 featuredImage: /images/upload/orville.jpeg
 author: Becky Laverty
-draft: true
+draft: false
 ---
 
 
